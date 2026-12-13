@@ -1,0 +1,9 @@
+/.lake/
+/build/
+*.olean
+*.ilean
+*.ndjson
+*.zst
+__pycache__/
+.DS_Store
+Thumbs.db
